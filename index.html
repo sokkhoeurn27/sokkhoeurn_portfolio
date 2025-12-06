@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sokkhoeurn's Portfolio - Web Developer & Creative Learner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         ============================================ -->
+    <nav class="nav-bar">
+        <div class="logo">SOKKHOEURN</div>
+        <button class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#favorites">Favorites</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                I'm a  <span class="typing-effect">Web Developer</span>
+            </h1>
+
+            <p class="hero-intro">
+                Welcome to my digital portfolio! I'm Sokkhoeurn, a passionate web developer and creative learner 
+                from Cambodia. I'm study at PNC .
+            </p>
+
+            <div class="hero-profile">
+                <img src="./img/image.png" alt="Sokkhoeurn" class="profile-image" onerror="this.src='https://via.placeholder.com/200?text=Profile+Photo'">
+            </div>
+
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('about')">About Me</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">Let's Connect</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-container">
+            <div class="about-text">
+                <h3>Hi! I'm Sokkhoeurn Leng</h3>
+                <p><strong>Age:</strong> 20+ | <strong>Location:</strong> Cambodia 🇰🇭 | <strong>Background:</strong> Webdeveloper Student</p>
+                <p>
+                    I believe in continuous learning and staying updated with the technology trends. I'm friendly, hardworking, and always ready to collaborate with talented individuals to build something extraordinary.
+                </p>
+
+                <p>
+                    <strong>My Goal:</strong> Become a Full-Stack Developer capable of building end-to-end web solutions and contribute to innovative tech projects that make a positive impact on society.
+                </p>
+
+                <div class="traits">
+                    <div class="trait-card">
+                        <div class="trait-icon">💪</div>
+                        <div class="trait-content">
+                            <h4>Hard-working</h4>
+                            <p>Dedicated & committed</p>
+                        </div>
+                    </div>
+                    <div class="trait-card">
+                        <div class="trait-icon">🧠</div>
+                        <div class="trait-content">
+                            <h4>Creative Thinker</h4>
+                            <p>Innovative solutions</p>
+                        </div>
+                    </div>
+                    <div class="trait-card">
+                        <div class="trait-icon">⚡</div>
+                        <div class="trait-content">
+                            <h4>Fast Learner</h4>
+                            <p>Quick adaptation</p>
+                        </div>
+                    </div>
+                    <div class="trait-card">
+                        <div class="trait-icon">😊</div>
+                        <div class="trait-content">
+                            <h4>Friendly</h4>
+                            <p>Team player</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-photo">
+                <img src="./img/image.png" alt="About Sokkhoeurn" onerror="this.src='https://via.placeholder.com/400x500?text=About+Photo'">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SKILLS SECTION
+         ============================================ -->
+    <section id="skills" class="skills">
+        <div class="section-title">
+            <h2>My Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Web Development -->
+            <div class="skill-category">
+                <h3>🖥️ Web Development</h3>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>HTML5</label>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="95%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Semantic & accessible HTML markup</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>CSS3 & Tailwind</label>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="90%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Responsive & modern styling</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>JavaScript</label>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="85%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">DOM manipulation & ES6+</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Bootstrap</label>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="88%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Component framework expertise</p>
+                </div>
+            </div>
+
+            <!-- Backend & Tools -->
+            <div class="skill-category">
+                <h3>⚙️ Backend & Tools</h3>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Node.js</label>
+                        <span class="skill-percentage">25%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="25%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star empty">★</span>
+                        <span class="star empty">★</span>
+                        <span class="star empty">★</span>
+                    </div>
+                    <p class="skill-description">Server-side JavaScript</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>PHP</label>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="80%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star empty">★</span>
+                    </div>
+                    <p class="skill-description">Backend development</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Git & GitHub</label>
+                        <span class="skill-percentage">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="92%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Version control mastery</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>VS Code</label>
+                        <span class="skill-percentage">93%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="93%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Code editor expertise</p>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-category">
+                <h3>🧠 Soft Skills</h3>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Problem Solving</label>
+                        <span class="skill-percentage">94%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="94%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Creative & analytical thinking</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Communication</label>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="88%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Clear & effective communication</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Team Collaboration</label>
+                        <span class="skill-percentage">91%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="91%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Cooperative & supportive team member</p>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <label>Time Management</label>
+                        <span class="skill-percentage">89%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-bar-fill" data-width="89%"></div>
+                    </div>
+                    <div class="star-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="skill-description">Efficient deadline management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAVORITES SECTION
+         ============================================ -->
+    <section id="favorites" class="favorites">
+        <div class="section-title">
+            <h2>My Favorites</h2>
+        </div>
+
+        <div class="favorites-container">
+            <!-- Hobbies -->
+            <div class="favorite-card">
+                <div class="favorite-icon">🎮</div>
+                <div class="favorite-content">
+                    <h4>Hobbies</h4>
+                    <ul>
+                        <li>Coding & Web Development</li>
+                        <li>Photography & Videography</li>
+                        <li>Gaming (Strategy & Adventure)</li>
+                        <li>Reading Tech Articles</li>
+                        <li>Traveling & Exploring</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Food -->
+            <div class="favorite-card">
+                <div class="favorite-icon">🍜</div>
+                <div class="favorite-content">
+                    <h4>Favorite Foods</h4>
+                    <ul>
+                        <li>Khmer Noodles</li>
+                        <li>BBQ </li>
+                        <li>Chinese soup</li>
+                        <li>Khmer dessert</li>
+                        <li>Seafood</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Movies -->
+            <div class="favorite-card">
+                <div class="favorite-icon">🎬</div>
+                <div class="favorite-content">
+                    <h4>Movies & Series</h4>
+                    <ul>
+                        <li>Action & Adventure</li>
+                        <li>Anime & Sci-Fi</li>
+                        <li>Thriller & Mystery</li>
+                        <li>Inspirational Documentaries</li>
+                        <li>Tech-focused Shows</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Music -->
+            <div class="favorite-card">
+                <div class="favorite-icon">🎵</div>
+                <div class="favorite-content">
+                    <h4>Favorite Music</h4>
+                    <ul>
+                        <li>Chinese song</li>
+                        <li>English song</li>
+                        <li>Motivate song</li>
+                        <li>Sad song</li>
+                        <li>Vietnamese songs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Books -->
+            <div class="favorite-card">
+                <div class="favorite-icon">📚</div>
+                <div class="favorite-content">
+                    <h4>Favorite Books</h4>
+                    <ul>
+                        <li>Tech & Programming</li>
+                        <li>Self-Development</li>
+                        <li>Science Fiction</li>
+                        <li>Business & Entrepreneurship</li>
+                        <li>Inspirational Stories</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Travel -->
+            <div class="favorite-card">
+                <div class="favorite-icon">✈️</div>
+                <div class="favorite-content">
+                    <h4>Dream Destinations</h4>
+                    <ul>
+                        <li>Japan</li>
+                        <li> USA</li>
+                        <li>Singapore </li>
+                        <li>Europ</li>
+                        <li>China</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Inspiring Quotes -->
+        <div style="margin-top: 3rem;">
+            <h3 style="text-align: center; margin-bottom: 2rem;">Inspiring Quotes</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="quote-card">
+                    <p class="quote-text">"The only way to do great work is to love what you do."</p>
+                    <p class="quote-author">— Steve Jobs</p>
+                </div>
+                <div class="quote-card">
+                    <p class="quote-text">"Code is poetry written in a language computers understand."</p>
+                    <p class="quote-author">— Unknown Developer</p>
+                </div>
+                <div class="quote-card">
+                    <p class="quote-text">"Don't watch the clock; do what it does. Keep going."</p>
+                    <p class="quote-author">— Sam Levenson</p>
+                </div>
+                <div class="quote-card">
+                    <p class="quote-text">"Innovation distinguishes between a leader and a follower."</p>
+                    <p class="quote-author">— Steve Jobs</p>
+                </div>
+                <div class="quote-card">
+                    <p class="quote-text">"The best time to plant a tree was 20 years ago. The second best time is now."</p>
+                    <p class="quote-author">— Chinese Proverb</p>
+                </div>
+                <div class="quote-card">
+                    <p class="quote-text">"Life is either a daring adventure or nothing at all."</p>
+                    <p class="quote-author">— Helen Keller</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ PROJECTS SECTION
+    <section id="projects" class="projects">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #4298e3 0%, #51b4b9 100%);"><div class="favorite-icon">🔐</div></div>
+                <div class="project-content">
+                    <h3>Security Education App</h3>
+                    <p class="project-description">
+                       The Security Education App is an interactive learning platform designed to teach users about digital safety, cyber threats, and secure online behavior
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Basic Security</li>
+                        <li>Cybersecurity Lessons</li>
+                        <li>Interactive Learning</li>
+                        <li>Mini-Games for Learning</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">GitHub</a>
+                        <a href="#" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"><div class="favorite-icon">🖥️</div></div>
+                <div class="project-content">
+                    <h3>Movies Management system</h3>
+                    <p class="project-description">
+                        The Movies Management System is a web-based application designed to store, organize, and manage movie information efficiently
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Add New Movies</li>
+                        <li>Edit/Update Movies</li>
+                        <li>Delete Movies</li>
+                        <li>View Movie List</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">GitHub</a>
+                        <a href="#" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"><div class="favorite-icon">👨‍💻</div></div>
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+                    <p class="project-description">
+                        A personal portfolio showcasing projects, skills, and experience with smooth animations and modern design principles.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Responsive</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Responsive Design</li>
+                        <li>Smooth Animations</li>
+                        <li>Dark/Light Mode</li>
+                        <li>Contact Form</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com" target="_blank">GitHub</a>
+                        <a href="#" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+<!-- 
+  CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project or just say hello..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message 📨</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>📍 Location</h3>
+                    <p>Cambodia</p>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Passionate about connecting with developers worldwide!</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:sokkhoeurn.leng@email.com">sokkhoeurn.leng@email.com</a></p>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Feel free to reach out for collaborations or inquiries!</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🔗 Social Links</h3>
+                    <div class="social-links">
+                        <a href="https://facebook.com/sokkhoeurn" target="_blank" class="social-link" title="Facebook">f</a>
+                        <a href="https://github.com/sokkhoeurn" target="_blank" class="social-link" title="GitHub">◆</a>
+                        <a href="https://linkedin.com/in/sokkhoeurn" target="_blank" class="social-link" title="LinkedIn">in</a>
+                        <a href="https://telegram.me/sokkhoeurn" target="_blank" class="social-link" title="Telegram">✈️</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>💼 Professional</h3>
+                    <p>Open for collaboration and freelance projects.</p>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">Let's build something amazing together!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- 
+ footer -->
+
+    <footer>
+        <p>&copy; 2025 Sokkhoeurn. All rights reserved. | Built with heart and passion</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
